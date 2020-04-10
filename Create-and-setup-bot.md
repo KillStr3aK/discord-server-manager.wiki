@@ -1,3 +1,4 @@
+# STEP 1: CREATE A BRAND NEW BOT
 # Follow the steps here: https://github.com/Deathknife/sourcemod-discord/wiki/Setting-up-a-Bot-Account
 # Except the last one, that code no longer works
 Here is the new one:
