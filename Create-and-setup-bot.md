@@ -3,8 +3,8 @@
 ### Except the last one, that code no longer works
 Here is the new one:
 
-```var ws = new WebSocket('wss://gateway.discord.gg/?v=6&encoding=json');
-
+```
+var ws = new WebSocket('wss://gateway.discord.gg/?v=6&encoding=json');
 ws.onopen = () => {
     var mystring = JSON.stringify({
      "op": 2,
